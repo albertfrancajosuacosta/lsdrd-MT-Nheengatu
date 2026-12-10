@@ -10,6 +10,16 @@ Repository for sharing the codes and datasets used in the article "Linguistic So
 
 ## Structure
 
+### File1.ext
+
+### File1.ext
+
+### File1.ext
+
+### File1.ext
+
+### Linguistic Sovereignty in the Digital Rights Debate: A Comparison of Machine Translation Models for Nheengatu.pdf
+
 ## Authors
 
 Albert França Josuá Costa<br>
