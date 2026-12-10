@@ -4,7 +4,9 @@ Linguistic Sovereignty in the Digital Rights Debate: A Comparison of Machine Tra
 
 Repository for sharing the codes and datasets used in the article "Linguistic Sovereignty in the Digital Rights Debate: A Comparison of Machine Translation Models for Nheengatu".
 
-## Abstract/Kua resé
+## Abstract
+
+## Kua resé
 
 ## Structure
 
