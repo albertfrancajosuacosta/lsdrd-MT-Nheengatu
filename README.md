@@ -6,9 +6,9 @@ Repository for sharing the codes and datasets used in the article "Linguistic So
 
 Authors
 
-Albert França Josuá Costa [Federal Institute of Education, Science and Technology of Amazonas - Manaus East Zone Campus | albert.costa@ifam.edu.br]
+Albert França Josuá Costa [Federal Institute of Education, Science and Technology of Amazonas - Manaus East Zone Campus | albert.costa@ifam.edu.br | https://busca-cv-lattes.cnpq.br/curriculo/2975180103165963]
 
-Régis Antônio Saraiva Albuquerque [Brazilian Agricultural Research Corporation (Embrapa) | regis.albuquerque1@gmail.com]
+Régis Antônio Saraiva Albuquerque [Brazilian Agricultural Research Corporation (Embrapa) | regis.albuquerque1@gmail.com | https://busca-cv-lattes.cnpq.br/curriculo/5133854135685623]
 
 Saulo Souza de Macedo [Federal Institute of Education, Science and Technology of Rondônia - North Zone | saulo.macedo@ifro.edu.br]
 
