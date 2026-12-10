@@ -4,7 +4,7 @@ Linguistic Sovereignty in the Digital Rights Debate: A Comparison of Machine Tra
 
 Repository for sharing the codes and datasets used in the article "Linguistic Sovereignty in the Digital Rights Debate: A Comparison of Machine Translation Models for Nheengatu".
 
-Authors
+## Authors
 
 Albert França Josuá Costa<br>
 [Federal Institute of Education, Science and Technology of Amazonas - Manaus East Zone Campus | albert.costa@ifam.edu.br | https://busca-cv-lattes.cnpq.br/curriculo/2975180103165963]
