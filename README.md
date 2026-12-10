@@ -20,7 +20,7 @@ Repository for sharing the codes and datasets used in the article "Linguistic So
 
 ### Linguistic Sovereignty in the Digital Rights Debate: A Comparison of Machine Translation Models for Nheengatu.pdf
 
-The article file in PDF.
+The article in PDF format.
 
 ## Authors
 
