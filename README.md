@@ -10,6 +10,6 @@ Albert França Josuá Costa [Federal Institute of Education, Science and Technol
 
 Régis Antônio Saraiva Albuquerque [Brazilian Agricultural Research Corporation (Embrapa) | regis.albuquerque1@gmail.com | https://busca-cv-lattes.cnpq.br/curriculo/5133854135685623]
 
-Saulo Souza de Macedo [Federal Institute of Education, Science and Technology of Rondônia - North Zone | saulo.macedo@ifro.edu.br]
+Saulo Souza de Macedo [Federal Institute of Education, Science and Technology of Rondônia - North Zone | saulo.macedo@ifro.edu.br | https://busca-cv-lattes.cnpq.br/curriculo/2536103991980604]
 
 
