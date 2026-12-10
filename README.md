@@ -13,6 +13,6 @@ Régis Antônio Saraiva Albuquerque<br>
 [Brazilian Agricultural Research Corporation (Embrapa) | regis.albuquerque1@gmail.com | https://busca-cv-lattes.cnpq.br/curriculo/5133854135685623]
 
 Saulo Souza de Macedo<br>
-[Federal Institute of Education, Science and Technology of Rondônia - North Zone | saulo.macedo@ifro.edu.br | https://busca-cv-lattes.cnpq.br/curriculo/2536103991980604]
+[Federal Institute of Education, Science and Technology of Rondônia - North Zone Campus | saulo.macedo@ifro.edu.br | https://busca-cv-lattes.cnpq.br/curriculo/2536103991980604]
 
 
