@@ -10,13 +10,13 @@ Repository for sharing the codes and datasets used in the article "Linguistic So
 
 ## Structure
 
-### File1.ext
+### File1.ipynb
 
-### File1.ext
+### File2.ipynb
 
-### File1.ext
+### File3.ipynb
 
-### File1.ext
+### FileN.ipynb
 
 ### Linguistic Sovereignty in the Digital Rights Debate: A Comparison of Machine Translation Models for Nheengatu.pdf
 
