@@ -18,9 +18,10 @@ Repository for sharing the codes and datasets used in the article "Linguistic So
 
 - FileN.ipynb
 
-### Linguistic Sovereignty in the Digital Rights Debate: A Comparison of Machine Translation Models for Nheengatu.pdf
+- glossary.csv: Privacy and Data Protection Glossary from Brazil’s National Data Protection Authority (ANPD), available in Portuguese.
 
-The article in PDF format.
+- Linguistic Sovereignty in the Digital Rights Debate: A Comparison of Machine Translation Models for Nheengatu.pdf: The article in PDF format.
+
 
 ## Authors
 
