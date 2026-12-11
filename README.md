@@ -31,6 +31,9 @@ Albert França Josuá Costa<br>
 Régis Antônio Saraiva Albuquerque<br>
 [Brazilian Agricultural Research Corporation (Embrapa) | regis.albuquerque1@gmail.com | https://busca-cv-lattes.cnpq.br/curriculo/5133854135685623]
 
+Aluízio Catão dos Santos Neto <br>
+[Independent Researcher | aluizio2210@gmail.com | https://busca-cv-lattes.cnpq.br/curriculo/0272908240515528]
+
 Saulo Souza de Macedo<br>
 [Federal Institute of Education, Science and Technology of Rondônia - North Zone Campus | saulo.macedo@ifro.edu.br | https://busca-cv-lattes.cnpq.br/curriculo/2536103991980604]
 
