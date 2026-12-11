@@ -10,13 +10,13 @@ Repository for sharing the codes and datasets used in the article "Linguistic So
 
 ## Structure
 
-- File1.ipynb
+- NLLB_600M.ipynb
 
-- File2.ipynb
+- NLLB_1_3B_Flagship.ipynb
 
-- File3.ipynb
+- NLLB_1_3B_Average.ipynb
 
-- FileN.ipynb
+- Qwen3_5_2B.ipynb
 
 - glossary.xlsx: Privacy and Data Protection Glossary from Brazil’s National Data Protection Authority (ANPD), available in Portuguese.
 
