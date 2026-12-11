@@ -18,7 +18,7 @@ Repository for sharing the codes and datasets used in the article "Linguistic So
 
 - FileN.ipynb
 
-- glossary.csv: Privacy and Data Protection Glossary from Brazil’s National Data Protection Authority (ANPD), available in Portuguese.
+- glossary.xlsx: Privacy and Data Protection Glossary from Brazil’s National Data Protection Authority (ANPD), available in Portuguese.
 
 - Linguistic Sovereignty in the Digital Rights Debate: A Comparison of Machine Translation Models for Nheengatu.pdf: The article in PDF format.
 
